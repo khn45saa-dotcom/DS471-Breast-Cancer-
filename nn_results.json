@@ -1,0 +1,19 @@
+{
+  "selected_hyperparameters": {
+    "hidden_units": [
+      128,
+      64,
+      32
+    ],
+    "dropout": 0.3,
+    "lr": 0.001,
+    "batch_size": 32
+  },
+  "validation_metrics": {
+    "accuracy": 0.9764705882352941,
+    "precision": 1.0,
+    "recall": 0.9622641509433962,
+    "f1_score": 0.9807692307692307,
+    "roc_auc": 1.0
+  }
+}

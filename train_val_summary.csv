@@ -1,0 +1,5 @@
+Model,Train Acc,CV Acc,Val Acc,Train F1 (Malig.),CV F1 (Malig.),Val F1 (Malig.),Val Recall (Malig.),Val Precision (Malig.),Val ROC-AUC,Acc gap (Train-Val)
+SVM (default),0.9824,0.9698,0.9765,0.9759,0.9589,0.9697,1.0,0.9412,1.0,0.0059
+SVM (tuned),0.9824,0.9774,0.9765,0.9758,0.9681,0.9688,0.9688,0.9688,0.9988,0.0059
+Random Forest (default),1.0,0.9581,0.9882,1.0,0.9437,0.9846,1.0,0.9697,0.9994,0.0118
+Random Forest (tuned),0.9874,0.9648,0.9647,0.9831,0.9538,0.9552,1.0,0.9143,1.0,0.0227

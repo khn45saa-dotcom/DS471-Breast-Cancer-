@@ -1,0 +1,4 @@
+Model,Input data,Size of fitted model,Interpretability,Needs feature scaling
+SVM,Scaled features,31 parameters (linear: 30 weights + 1 bias),High — one signed weight per feature,Yes
+Random Forest,Original features,"500 trees, 11,474 nodes","Medium — feature importances, but 500 trees",No
+Neural Network,Scaled features,"15,233 weights (3 hidden layers: 128-64-32 with BatchNorm)",Low — black box,Yes

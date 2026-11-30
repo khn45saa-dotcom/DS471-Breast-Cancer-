@@ -1,0 +1,45 @@
+{
+  "test_set_size": 86,
+  "metrics": {
+    "SVM": {
+      "Accuracy": 0.9418604651162791,
+      "Precision (M)": 1.0,
+      "Recall (M)": 0.84375,
+      "F1 (M)": 0.9152542372881356,
+      "Specificity (B)": 1.0,
+      "ROC-AUC": 0.9907407407407407,
+      "PR-AUC (M)": 0.987211181515617,
+      "MCC": 0.8787751491205611,
+      "Missed malignant (FN)": 5.0,
+      "False alarms (FP)": 0.0
+    },
+    "Random Forest": {
+      "Accuracy": 0.8837209302325582,
+      "Precision (M)": 0.84375,
+      "Recall (M)": 0.84375,
+      "F1 (M)": 0.84375,
+      "Specificity (B)": 0.9074074074074074,
+      "ROC-AUC": 0.9803240740740741,
+      "PR-AUC (M)": 0.9691950509309817,
+      "MCC": 0.7511574074074074,
+      "Missed malignant (FN)": 5.0,
+      "False alarms (FP)": 5.0
+    },
+    "Neural Network": {
+      "Accuracy": 0.9534883720930233,
+      "Precision (M)": 0.9375,
+      "Recall (M)": 0.9375,
+      "F1 (M)": 0.9375,
+      "Specificity (B)": 0.9629629629629629,
+      "ROC-AUC": 0.9924768518518519,
+      "PR-AUC (M)": 0.9892931795084996,
+      "MCC": 0.9004629629629629,
+      "Missed malignant (FN)": 2.0,
+      "False alarms (FP)": 2.0
+    }
+  },
+  "best_model_by_F1_malignant": "Neural Network",
+  "best_model_by_recall_malignant": "Neural Network",
+  "best_model_by_accuracy": "Neural Network",
+  "selected_model": "Neural Network"
+}

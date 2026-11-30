@@ -1,0 +1,3 @@
+Model,Train Acc,Val Acc,Train F1 (Malig.),Val F1 (Malig.),Val Recall (Malig.),Val ROC-AUC,Acc gap (Train-Val)
+SVM (default),0.9824,0.9765,0.9759,0.9697,1.0,1.0,0.0059
+Random Forest (default),1.0,0.9882,1.0,0.9846,1.0,0.9994,0.0118

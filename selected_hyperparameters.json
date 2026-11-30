@@ -1,0 +1,26 @@
+{
+  "SVM": {
+    "C": 0.01,
+    "class_weight": null,
+    "gamma": "scale",
+    "kernel": "linear",
+    "probability": true
+  },
+  "RandomForest": {
+    "class_weight": "balanced",
+    "max_depth": 10,
+    "max_features": "log2",
+    "min_samples_leaf": 2,
+    "min_samples_split": 10,
+    "n_estimators": 500
+  },
+  "cv_scheme": {
+    "SVM": "GridSearchCV, Repeated Stratified 5-fold x3",
+    "RandomForest": "RandomizedSearchCV (30 iter), Repeated Stratified 5-fold x2"
+  },
+  "refit_metric": "F1 of malignant class (pos_label=0)",
+  "input_data": {
+    "SVM": "scaled (train_scaled/validation_scaled)",
+    "RandomForest": "original (train_original/validation_original)"
+  }
+}
